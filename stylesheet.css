@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Times New Roman_R13';
+    src: url('TimesNewRoman_R13.woff2') format('woff2'),
+        url('TimesNewRoman_R13.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
